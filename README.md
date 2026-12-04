@@ -14,6 +14,8 @@ The engine is planned to be mounted behind the driver, so the cable system is de
 **Design status:** Preliminary CAD design completed. Physical fabrication, detailed engineering calculations, and vehicle-level validation remain pending.
 
 ---
+<img width="1911" height="1071" alt="image" src="https://github.com/user-attachments/assets/f6a93052-9fc2-448e-a80b-31805ae4449f" />
+
 
 ## 2. Working Principle
 
@@ -381,3 +383,4 @@ The project also provides an opportunity to apply mechanical engineering concept
 Although the current design is still at the CAD development stage, it establishes a foundation for further engineering analysis, fabrication, and testing.
 
 **The ultimate objective is to develop a mechanically reliable, lightweight, serviceable, and competition-compliant throttle actuation system.**
+
